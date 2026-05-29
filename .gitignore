@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+college-zenith-app-main/node_modules
+
+# Build output
+college-zenith-app-main/dist
+dist
+
+# Local caches and logs
+.npm-cache
+college-zenith-app-main/.npm-cache
+*.log
+npm-debug.log*
+
+# Local environment
+*.local

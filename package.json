@@ -1,0 +1,14 @@
+{
+  "name": "college-website-template-main",
+  "private": true,
+  "workspaces": [
+    "college-zenith-app-main"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w college-zenith-app-main -- --host 127.0.0.1",
+    "build": "npm run build -w college-zenith-app-main",
+    "preview": "npm run preview -w college-zenith-app-main -- --host 127.0.0.1",
+    "lint": "npm run lint -w college-zenith-app-main",
+    "format": "npm run format -w college-zenith-app-main"
+  }
+}
